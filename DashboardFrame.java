@@ -1,8 +1,8 @@
-import javax.swing.*;
-import javax.swing.table.DefaultTableModel;
 import java.awt.*;
 import java.io.FileWriter;
 import java.io.IOException;
+import javax.swing.*;
+import javax.swing.table.DefaultTableModel;
 
 /**
  * DashboardFrame - the main window shown after login.
@@ -15,14 +15,14 @@ public class DashboardFrame extends JFrame {
     private static final Color HEADER_COLOR = new Color(33, 64, 105);
     private static final Color BACKGROUND_COLOR = new Color(244, 246, 249);
 
-    private Inventory inventory;   // the data and logic of the system
-    private User user;             // the logged-in user (Admin or Staff)
+    private final Inventory inventory;   // the data and logic of the system
+    private final User user;             // the logged-in user (Admin or Staff)
 
     // Dashboard summary values
-    private JLabel totalProductsLabel = new JLabel();
-    private JLabel totalItemsLabel = new JLabel();
-    private JLabel lowStockLabel = new JLabel();
-    private JLabel inventoryValueLabel = new JLabel();
+    private final JLabel totalProductsLabel = new JLabel();
+    private final JLabel totalItemsLabel = new JLabel();
+    private final JLabel lowStockLabel = new JLabel();
+    private final JLabel inventoryValueLabel = new JLabel();
 
     // Tables and their data models
     private DefaultTableModel productModel;
@@ -31,11 +31,11 @@ public class DashboardFrame extends JFrame {
     private JTable productTable;
 
     // Stock In / Stock Out form fields
-    private JTextField stockIdField = new JTextField(8);
-    private JTextField stockQuantityField = new JTextField(8);
+    private final JTextField stockIdField = new JTextField(8);
+    private final JTextField stockQuantityField = new JTextField(8);
 
     // Report text area
-    private JTextArea reportArea = new JTextArea();
+    private final JTextArea reportArea = new JTextArea();
 
     public DashboardFrame(Inventory inventory, User user) {
         this.inventory = inventory;

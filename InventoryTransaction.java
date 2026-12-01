@@ -3,11 +3,11 @@ import java.time.LocalDateTime;
 
 public abstract class InventoryTransaction implements Serializable {
     private static final long serialVersionUID = 1L;
-    private String type;
-    private int productId;
-    private String productName;
-    private int quantity;
-    private String date;
+    private final String type;
+    private final int productId;
+    private final String productName;
+    private final int quantity;
+    private final String date;
 
     public InventoryTransaction(String type, Product product, int quantity) {
         this.type = type;

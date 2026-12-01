@@ -7,8 +7,8 @@ import java.util.ArrayList;
  */
 public class Inventory implements Serializable {
     private static final long serialVersionUID = 1L;
-    private ArrayList<Product> products = new ArrayList<>();
-    private ArrayList<InventoryTransaction> transactions = new ArrayList<>();
+    private final ArrayList<Product> products = new ArrayList<>();
+    private final ArrayList<InventoryTransaction> transactions = new ArrayList<>();
 
     public ArrayList<Product> getProducts() { return products; }
     public ArrayList<InventoryTransaction> getTransactions() { return transactions; }
